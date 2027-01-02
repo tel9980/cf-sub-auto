@@ -1,0 +1,2 @@
+hysteria2://capadm0121188a@66.70.179.198:443?insecure=1&sni=vpn.local&obfs=salamander&obfs-password=KCxd7iT2uwrrWvLM#%F0%9F%91%BD44%40oneclickvpnkeys
+hysteria2://wJWujd2BF6RNGvAVemJgUYDTcUgS5GzvOl6ynpx6tvJ1ZvqPdQmFkTsedhHyStd-@yukari.leeinx.com:443?insecure=1&sni=yukari.leeinx.com&obfs=salamander&obfs-password=BD3BPJD7nH9xwVpq5flKpxK7p2q_7s1g2RPdCUH3b6B5NAcvmR8Hl-EjReSGD3hC#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA%2021
